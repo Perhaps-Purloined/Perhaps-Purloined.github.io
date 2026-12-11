@@ -54,7 +54,7 @@
       </div>
       <div class="hero-art" role="region" aria-roledescription="carousel"
         aria-label="Perhaps Purloined game screenshots">
-        <div class="carousel-images">
+        <button type="button" class="carousel-images" aria-label="Enlarge gameplay screenshots" disabled>
           <img src="carousel/000.png" alt="A visitor welcomes the new shopkeeper.">
           <img src="carousel/001.png" alt="A tutorial explains the shop's on-screen counters." hidden>
           <img src="carousel/002.png" alt="A tutorial points out the key rack, calendar, and inventory ledger." hidden>
@@ -68,9 +68,9 @@
           <img src="carousel/008.png" alt="A customer buys produce while the shopkeeper tracks a profit-making quest."
             hidden>
           <img src="carousel/009.png" alt="A farmers offers a wholesale batch of produce to the shopkeeper." hidden>
-        </div>
+        </button>
         <div class="art-caption">
-          <span>EARLY GAMEPLAY, GRAPHICS WILL BE IMPROVED <span class="carousel-count">01 / 10</span></span>
+          <span>EARLY GAMEPLAY, GRAPHICS WILL BE IMPROVED <span class="carousel-count">01 / 10</span><br><span class="carousel-hint" hidden>SELECT IMAGE TO ENLARGE ↗</span></span>
           <div class="carousel-controls" hidden>
             <button type="button" class="carousel-previous" aria-label="Previous screenshot">←</button>
             <button type="button" class="carousel-toggle">Pause</button>
@@ -78,6 +78,18 @@
           </div>
         </div>
       </div>
+      <dialog class="carousel-viewer" aria-label="Enlarged gameplay screenshots">
+        <div class="viewer-header">
+          <span>EARLY GAMEPLAY <span class="viewer-count"></span></span>
+          <button type="button" class="viewer-close" aria-label="Close enlarged screenshots" autofocus>✕</button>
+        </div>
+        <div class="viewer-image"><img alt=""></div>
+        <div class="viewer-controls">
+          <button type="button" class="viewer-previous" aria-label="Previous screenshot">← Previous</button>
+          <button type="button" class="viewer-toggle">Pause</button>
+          <button type="button" class="viewer-next" aria-label="Next screenshot">Next →</button>
+        </div>
+      </dialog>
     </section>
 
     <div class="ticker" aria-hidden="true">
