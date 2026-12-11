@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="carousel.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -41,11 +42,26 @@
         </div>
         <p class="hero-note"><span aria-hidden="true">✦</span> Made by humans, for humans (and maybe a few goblins).</p>
       </div>
-      <div class="hero-art">
-        <div class="art-label">A SHOP OF<br><strong>POSSIBILITIES</strong> <span>✦</span></div>
-        <img src="shop.svg" alt="A colorful pixel-art fantasy shop with an awning, potion bottles, and a welcoming door">
-        <div class="art-stamp"><span>EST.</span><strong>IN<br>PROGRESS</strong><span>✦ ✦ ✦</span></div>
-        <p class="art-caption"><span>FIG. 01</span> YOUR ADVENTURE STARTS HERE <span>✳</span></p>
+      <div class="hero-art" role="region" aria-roledescription="carousel" aria-label="Perhaps Purloined game screenshots">
+        <div class="carousel-images">
+          <img src="carousel/Screenshot%20(308).png" alt="A visitor welcomes the new shopkeeper.">
+          <img src="carousel/Screenshot%20(309).png" alt="A tutorial explains the shop's on-screen counters." hidden>
+          <img src="carousel/Screenshot%20(310).png" alt="A tutorial points out the key rack, calendar, and inventory ledger." hidden>
+          <img src="carousel/Screenshot%20(311).png" alt="A tutorial introduces the service bell, window shutters, and bed." hidden>
+          <img src="carousel/Screenshot%20(312).png" alt="A tutorial explains the display case, counter, inventory grid, and trash bucket." hidden>
+          <img src="carousel/Screenshot%20(313).png" alt="A tutorial points out the king's poster, criminal watchlist, and cabinet." hidden>
+          <img src="carousel/Screenshot%20(314).png" alt="Fresh produce is arranged in the shop's inventory." hidden>
+          <img src="carousel/Screenshot%20(315).png" alt="A customer buys fresh produce at the shop window." hidden>
+          <img src="carousel/Screenshot%20(316).png" alt="A customer buys produce while the shopkeeper tracks a profit-making quest." hidden>
+        </div>
+        <div class="art-caption">
+          <span>EARLY GAMEPLAY <span class="carousel-count">01 / 09</span></span>
+          <div class="carousel-controls" hidden>
+            <button type="button" class="carousel-previous" aria-label="Previous screenshot">←</button>
+            <button type="button" class="carousel-toggle">Pause</button>
+            <button type="button" class="carousel-next" aria-label="Next screenshot">→</button>
+          </div>
+        </div>
       </div>
     </section>
 
