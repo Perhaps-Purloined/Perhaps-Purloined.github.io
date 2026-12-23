@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lead-visual-designer",
+    "title": "Lead Visual<br>Designer",
+    "archetype": "The Visionary",
+    "description": "Define and articulate the visual style of the game, from its overall feel to the details that make the world unmistakably ours.",
+    "tag": "Visual Direction",
+    "theme": "peach",
+    "icon": "✳"
+  },
+  {
+    "id": "game-writer",
+    "title": "Game<br>Writer",
+    "archetype": "The Storyteller",
+    "description": "Give the world its voice through narrative, dialogue, and quest lines that make every encounter feel like a story worth telling.",
+    "tag": "Words & Worlds",
+    "theme": "yellow",
+    "icon": "✎"
+  },
+  {
+    "id": "game-designer",
+    "title": "Game<br>Designer",
+    "archetype": "The World Builder",
+    "description": "Help define the systems, mechanics, and pacing that make the game tick, and document them in the Game Design Document (GDD).",
+    "tag": "Systems & Mechanics",
+    "theme": "lavender",
+    "icon": "✣"
+  },
+  {
+    "id": "lead-sound-designer",
+    "title": "Lead Sound<br>Designer",
+    "archetype": "The Sound Weaver",
+    "description": "Take responsibility for making the game sound as good as it feels, shaping an audio world full of character and atmosphere.",
+    "tag": "Sound & Atmosphere",
+    "theme": "blue",
+    "icon": "♫"
+  },
+  {
+    "id": "pixel-artist",
+    "title": "Pixel Artists<br><small>(lots of you!)</small>",
+    "archetype": "The Pixel Wizards",
+    "description": "Beginners, seasoned sprite makers, and everyone in between: we'd love many pixel artists of all levels to help fill this world with life.",
+    "tag": "All Experience Levels",
+    "theme": "green",
+    "icon": "✦"
+  },
+  {
+    "id": "social-media-manager",
+    "title": "Social Media<br>Manager",
+    "archetype": "The Town Crier",
+    "description": "Help share our journey, connect with the community, and bring more people along for the adventure.",
+    "tag": "Community & Socials",
+    "theme": "peach",
+    "icon": "✳"
+  },
+  {
+    "id": "game-content-integrator",
+    "title": "Game Content<br>Integrator",
+    "archetype": "The Integrator",
+    "description": "Work with the Game Writer, Lead Sound Designer, and Pixel Artists to integrate their texts, images, and sounds into the game. It's a decent starting point for someone looking to gain software development experience.",
+    "tag": "Content & Development",
+    "theme": "yellow",
+    "icon": "✣"
+  },
+  {
+    "id": "talent-scout",
+    "title": "Talent<br>Scout",
+    "archetype": "The Pathfinder",
+    "description": "Seek out talented people, discover promising communities, and help bring creative minds together to make Perhaps Purloined a reality.",
+    "tag": "Talent Discovery & Outreach",
+    "theme": "lavender",
+    "icon": "⚑"
+  }
+]
